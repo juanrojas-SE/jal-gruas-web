@@ -1324,5 +1324,50 @@
     });
   </script>
 
+<!-- BANNER LEGAL JAL GRÚA -->
+<div id="legal-cookie-banner" style="display: none; position: fixed; bottom: 0; left: 0; width: 100%; background: #121212; color: #e0e0e0; padding: 20px; box-shadow: 0 -5px 15px rgba(0,0,0,0.5); border-top: 3px solid #ffcc00; z-index: 99999; font-family: 'Segoe UI', Tahoma, sans-serif; box-sizing: border-box;">
+  <div style="max-width: 1200px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 15px;">
+    <p style="margin: 0; font-size: 14px; line-height: 1.5; flex: 1; min-width: 300px;">
+      <strong>Jal Grúas</strong> utiliza cookies propias y de terceros (incluido Google) para fines analíticos, mostrar publicidad personalizada y garantizar el funcionamiento del sitio. Al navegar, autorizas el tratamiento de tus datos según nuestra 
+      <a href="privacidad.html" style="color: #ffcc00; text-decoration: underline; font-weight: bold;">Política de Tratamiento de Datos</a>.
+    </p>
+    <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+      <button id="reject-legal" style="background: transparent; color: #ffcc00; border: 2px solid #ffcc00; padding: 10px 20px; border-radius: 4px; font-size: 14px; font-weight: bold; cursor: pointer; transition: 0.3s;">
+        Rechazar
+      </button>
+      <button id="accept-legal" style="background: #ffcc00; color: #000000; border: 2px solid #ffcc00; padding: 10px 20px; border-radius: 4px; font-size: 14px; font-weight: bold; cursor: pointer; transition: 0.3s;">
+        Aceptar Todo
+      </button>
+    </div>
+  </div>
+</div>
+
+<script>
+  window.addEventListener("DOMContentLoaded", function () {
+    const banner = document.getElementById("legal-cookie-banner");
+    const acceptBtn = document.getElementById("accept-legal");
+    const rejectBtn = document.getElementById("reject-legal");
+
+    // Efectos hover por JS
+    rejectBtn.onmouseover = function() { this.style.background = '#333'; }
+    rejectBtn.onmouseout = function() { this.style.background = 'transparent'; }
+    acceptBtn.onmouseover = function() { this.style.background = '#e6b800'; }
+    acceptBtn.onmouseout = function() { this.style.background = '#ffcc00'; }
+
+    if (!localStorage.getItem("jal_grua_consent")) {
+      banner.style.display = "block";
+    }
+
+    acceptBtn.addEventListener("click", function () {
+      localStorage.setItem("jal_grua_consent", "accepted");
+      banner.style.display = "none";
+    });
+
+    rejectBtn.addEventListener("click", function () {
+      localStorage.setItem("jal_grua_consent", "rejected");
+      banner.style.display = "none";
+    });
+  });
+</script>
 </body>
 </html>
