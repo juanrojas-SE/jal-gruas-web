@@ -2,9 +2,30 @@
 <?xml-stylesheet type="text/css" href="https://www.xml-sitemaps.com/css/sitemap.css"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
+  <!-- Página Principal -->
   <url>
-       <loc>https://jalgruaservice.com/</loc>
-       <lastmod>2026-09-30T23:20:43+00:00</lastmod>
-       <priority>1.0000</priority>
+    <loc>https://jalgruaservice.com/</loc>
+    <lastmod>2026-10-15T20:23:00+00:00</lastmod>
+    <priority>1.0000</priority>
   </url>
+
+  <!-- Páginas Legales Obligatorias -->
+  <url>
+    <loc>https://jalgruaservice.com/privacidad.html</loc>
+    <lastmod>2026-10-15T20:23:00+00:00</lastmod>
+    <priority>0.3000</priority>
+  </url>
+
+  <url>
+    <loc>https://jalgruaservice.com/terminos.html</loc>
+    <lastmod>2026-10-15T20:23:00+00:00</lastmod>
+    <priority>0.3000</priority>
+  </url>
+
+  <url>
+    <loc>https://jalgruaservice.com/cookies.html</loc>
+    <lastmod>2026-10-15T20:23:00+00:00</lastmod>
+    <priority>0.3000</priority>
+  </url>
+
 </urlset>
